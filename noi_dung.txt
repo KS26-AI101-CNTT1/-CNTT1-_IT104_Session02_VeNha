@@ -39,3 +39,54 @@ Xem sơ đồ đường chạy
 
 (đường kẻ ngang tách phần ghi chú cuối trang)
 Trời mưa to, giải lùi sang Chủ nhật tuần kế tiếp.
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giải chạy Một Vòng Sân Trường</title>
+</head>
+<body>
+    <h1>Giải chạy Một Vòng Sân Trường</h1>
+
+    <img src="images/ap-phich.png" alt="Áp phích Giải chạy Một Vòng Sân Trường">
+
+    <p>Giải chạy gây quỹ mua sách cho thư viện ký túc xá, do Liên chi đoàn khoa Công nghệ tổ chức. Hạn đăng ký: hết ngày 20 tháng 12.</p>
+
+    <h2>Thông tin chung</h2>
+    <!-- Chèn bảng thứ nhất trong đề vào đây -->
+
+    <h2>Cự ly và lệ phí</h2>
+    <!-- Chèn bảng thứ hai trong đề vào đây -->
+
+    <h2>Chuẩn bị</h2>
+
+    <h3>Cần mang theo</h3>
+    <ul>
+        <li>Giày chạy đã đi quen chân</li>
+        <li>Bình nước cá nhân</li>
+        <li>Thẻ sinh viên</li>
+    </ul>
+
+    <h3>Các bước đăng ký</h3>
+    <ol>
+        <li>Chọn cự ly trong bảng lệ phí.</li>
+        <li>Điền phiếu đăng ký, ghi mã giải MV26.</li>
+        <li>Nộp lệ phí cho lớp trưởng và nhận số báo danh.</li>
+    </ol>
+
+    <h2>Lời nhắn của ban tổ chức</h2>
+    <p>Trưởng ban tổ chức viết trong thư mời:</p>
+    <blockquote>
+        <p>Chạy chậm cũng được, miễn là về tới đích cùng nhau.</p>
+    </blockquote>
+
+    <h2>Đăng ký</h2>
+    <p><a href="https://example.com/mot-vong-san-truong/dang-ky">Mở phiếu đăng ký</a></p>
+    <p><a href="https://example.com/mot-vong-san-truong/so-do">Xem sơ đồ đường chạy</a></p>
+
+    <hr>
+    <p>Trời mưa to, giải lùi sang Chủ nhật tuần kế tiếp.</p>
+</body>
+</html>
